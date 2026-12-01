@@ -159,7 +159,7 @@ fn profile() -> BTreeMap<String, (String, Installed)> {
     for (element, e) in v["elements"].as_object().into_iter().flatten() {
         let Some(attr) = e["attrPath"].as_str().and_then(|a| a.strip_prefix(SYSTEM)) else { continue };
         // nixpkgs, or the system's channel (what apps from nixpkgs install from now).
-        if !e["originalUrl"].as_str().is_some_and(|u| u.contains(NIXPKGS) || u.starts_with("github:nyxos-project/nyxos")) {
+        if !e["originalUrl"].as_str().is_some_and(|u| u.contains(NIXPKGS) || u.starts_with("github:design-nexus/nyxos")) {
             continue;
         }
         let path = e["storePaths"][0].as_str().unwrap_or("");

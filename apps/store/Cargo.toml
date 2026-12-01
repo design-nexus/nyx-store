@@ -7,8 +7,8 @@ license = "GPL-3.0-or-later"
 repository = "https://github.com/design-nexus/nyx-store"
 
 [dependencies]
-nyx-catalog = { git = "https://github.com/nyxos-project/nyx-system.git", rev = "3f3c454cdf34cfce571a5ff3802a25817e9301f9" }
-nyx-system-proto = { git = "https://github.com/nyxos-project/nyx-system.git", rev = "3f3c454cdf34cfce571a5ff3802a25817e9301f9" }
+nyx-catalog = { git = "https://github.com/design-nexus/nyx-system.git", rev = "3f3c454cdf34cfce571a5ff3802a25817e9301f9" }
+nyx-system-proto = { git = "https://github.com/design-nexus/nyx-system.git", rev = "3f3c454cdf34cfce571a5ff3802a25817e9301f9" }
 nyx-core = { git = "https://github.com/design-nexus/nyx-core.git", rev = "a258c315f056ac649586fdb55e98613056221411" }
 nyx-ui = { git = "https://github.com/design-nexus/nyx-design.git", rev = "914b14ec5574ca04cbb985b571cfbfb0a42aae15" }
 nyx-theme = { git = "https://github.com/design-nexus/nyx-design.git", rev = "914b14ec5574ca04cbb985b571cfbfb0a42aae15" }
